@@ -271,3 +271,4 @@ C:\Users\ferar\OneDrive\Área de Trabalho\Exo.WebAp\obj\Debug\net8.0\refint\Exo.
 C:\Users\ferar\OneDrive\Área de Trabalho\Exo.WebAp\obj\Debug\net8.0\Exo.WebApi.pdb
 C:\Users\ferar\OneDrive\Área de Trabalho\Exo.WebAp\obj\Debug\net8.0\Exo.WebApi.genruntimeconfig.cache
 C:\Users\ferar\OneDrive\Área de Trabalho\Exo.WebAp\obj\Debug\net8.0\ref\Exo.WebApi.dll
+C:\Users\ferar\OneDrive\Área de Trabalho\Exo.WebAp\obj\Debug\net8.0\Exo.WebApi.sourcelink.json
